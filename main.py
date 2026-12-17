@@ -99,6 +99,7 @@ def run_gpt2_text_generation():
         max_new_tokens=40,
         num_return_sequences=1,
         do_sample=False,
+        no_repeat_ngram_size=3,
         pad_token_id=50256
     )
 
